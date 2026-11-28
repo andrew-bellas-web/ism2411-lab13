@@ -1,0 +1,26 @@
+
+# Self-Assessment Questions
+# 1. A boolean filter selects the rows that meet a certain condition 
+#
+# 2. df["revenue"] returns a Series, while df[["revenue"]]
+# returns a DataFrame. This is importannt when a specific type of 
+# structure is needed.
+#
+# 3. Pandas lets me automate data analysis instead of
+# manually repeating the same steps in Excel.
+
+import pandas as pd
+
+# Exercise 1
+df = pd.read_csv('data/retail_sales.csv')
+
+print(df.head())
+print(df.shape)
+print(df.columns.tolist())
+print(df.dtypes)
+
+# Exercise 2
+south = df[df['region'] == 'South']
+
+print(len(south))
+print(south.head())
