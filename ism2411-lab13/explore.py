@@ -43,3 +43,11 @@ print(df['per_unit'].mean())
 # Exercise 6
 print(df['region'].unique())
 print(df['region'].value_counts())
+
+# Exercise 7
+selected = df[['region', 'product', 'revenue']]
+
+print(selected.shape)
+
+# Exercise 8
+df.to_csv('data/explored.csv', index=False)
